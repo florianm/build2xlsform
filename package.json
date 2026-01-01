@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "jasmine": "2.5.2",
-    "jasmine-reporters": "2.2.0",
+    "jasmine-reporters": "2.5.2",
     "livescript": "1.5.0"
   }
 }
